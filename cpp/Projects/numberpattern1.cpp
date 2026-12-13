@@ -18,7 +18,7 @@ int main() {
         while (pos < total) {
                 pos++;
                 hearts++;
-                for (int i - 0; i < n && pos < total; i++) {
+                for (int i = 0; i < n && pos < total; i++) {
                         pos++;
                 }
                 n++;
